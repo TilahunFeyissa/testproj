@@ -1,0 +1,12 @@
+{
+  "name": "testBAreExpo",
+  "displayName": "testBAreExpo",
+  "ios": {
+    "bundleIdentifier": "com.testBAreExpo"
+  },
+  "extra": {
+    "eas": {
+      "projectId": "528e019c-0c88-474f-8413-904087e71bcb"
+    }
+  }
+}
